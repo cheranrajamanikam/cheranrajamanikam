@@ -14,7 +14,8 @@ AI/ML engineering student (VTU 2022 scheme), open to internships, hackathons and
 
 - Open-source AI and full-stack contributions through Social Winter of Code (SWOC)
 - VeloGate, a Go LLM inference gateway (in progress)
-- [ESP32 AI speed-breaker](https://github.com/cheranrajamanikam/Speed-Breaker-System-) telemetry and energy-monitoring dashboard (in progress; hardware prototype under fabrication)
+- FailTape, a AI Agent Monitoring & Debugging Platform (in progress)
+- Google Student Ambassador — promoting Google technologies, cloud innovation, and student developer communities.
 
 ### Selected work
 

@@ -24,6 +24,9 @@ jobs:
 
       - name: Generate dragon SVGs
         uses: phamdung2301/contribution-dragon@b114a34e60e9db1ee9bc2de3a41b5e303464c947 # main, 2026-10-25
+        env:
+          DRAGON_OUT_DARK: dist/dragon-dark.svg
+          DRAGON_OUT_LIGHT: dist/dragon-light.svg
         with:
           user: cheranrajamanikam
           token: ${{ secrets.GITHUB_TOKEN }}

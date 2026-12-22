@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="180" viewBox="0 0 850 180" role="img" aria-labelledby="title desc">
+  <title id="title">Cheran Rajamanikam</title>
+  <desc id="desc">AI Systems &amp; Full-Stack Engineer &#183; Bengaluru, India</desc>
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#64748B" stroke-opacity="0.08" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="850" height="180" fill="#FAF9F6"/>
+  <rect width="850" height="180" fill="url(#grid)"/>
+  <rect x="56" y="50" width="32" height="3" rx="1.5" fill="#7C9CBF"/>
+  <text x="56" y="102" fill="#1E293B" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="46" font-weight="600" letter-spacing="-0.5">Cheran Rajamanikam</text>
+  <text x="56" y="136" fill="#64748B" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19">AI Systems &amp; Full-Stack Engineer &#183; Bengaluru, India</text>
+  <g id="circuit" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5">
+    <g stroke="#7C9CBF" stroke-opacity="0.9">
+      <path d="M850 48H782L766 64H718"/>
+      <path d="M850 116H800L784 100H742"/>
+    </g>
+    <g stroke="#64748B" stroke-opacity="0.35">
+      <path d="M850 82H760"/>
+      <path d="M850 146H812L798 132H770"/>
+      <path d="M782 48V26"/>
+    </g>
+    <circle cx="718" cy="64" r="4" fill="#FAF9F6" stroke="#7C9CBF"/>
+    <circle cx="742" cy="100" r="4" fill="#FAF9F6" stroke="#7C9CBF"/>
+    <circle cx="760" cy="82" r="3" fill="#FAF9F6" stroke="#64748B" stroke-opacity="0.6"/>
+    <circle cx="770" cy="132" r="3" fill="#FAF9F6" stroke="#64748B" stroke-opacity="0.6"/>
+    <circle cx="782" cy="26" r="3" fill="#FAF9F6" stroke="#64748B" stroke-opacity="0.6"/>
+  </g>
+</svg>

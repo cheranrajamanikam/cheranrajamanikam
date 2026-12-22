@@ -37,6 +37,7 @@ jobs:
         run: |
           test -s dist/dragon-dark.svg
           test -s dist/dragon-light.svg
+          ls -lh dist/
 
       - name: Publish to output branch
         uses: crazy-max/ghaction-github-pages@80cf0dddcbee30a0e5f9da6af0402c3aef8d1856 # v5.1.0
